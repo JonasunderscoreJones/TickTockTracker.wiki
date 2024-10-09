@@ -1,0 +1,1 @@
+The documentation is available at [docs.jonasjones.dev/ticktocktracker](https://docs.jonasjones.dev/ticktocktracker)
